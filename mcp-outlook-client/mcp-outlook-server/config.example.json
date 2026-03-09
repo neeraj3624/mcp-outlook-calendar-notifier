@@ -1,0 +1,14 @@
+{
+  "accounts": [
+    {
+      "name": "Primary",
+      "tenantId": "common",
+      "clientId": "your-client-id",
+      "clientSecret": "your-client-secret"
+    }
+  ],
+  "server": {
+    "port": 3333,
+    "redirectUri": "http://localhost:3333/auth/callback"
+  }
+}
